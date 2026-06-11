@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<div class="logo">📚 Study Planner</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="tasks.html">Tasks</a></li>
+<li><a href="timer.html">Timer</a></li>
+<li><a href="progress.html">Progress</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+</nav>
+
+<div class="task-container">
+
+<h1>📝 Study Tasks</h1>
+
+<div class="task-form">
+
+<input type="text" id="subject"
+placeholder="Subject">
+
+<input type="text" id="task"
+placeholder="Task">
+
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<button onclick="addTask()">
+Add Task
+</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="tasks.js"></script>
+
+</body>
+</html>
